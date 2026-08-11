@@ -1,0 +1,15 @@
+{
+  "name": "jaldi-the-late",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Jaldi The Late — a 3-lane endless runner. Outrun the reporters.",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "dev": "node scripts/serve.mjs",
+    "vendor": "cp node_modules/phaser/dist/phaser-arcade-physics.min.js vendor/phaser.min.js"
+  },
+  "devDependencies": {
+    "phaser": "^3.90.0"
+  }
+}
